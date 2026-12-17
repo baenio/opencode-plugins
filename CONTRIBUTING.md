@@ -8,8 +8,13 @@ Every plugin lives in its own folder under `plugins/` and is its own package. De
 
 ```text
 assets/
+  message-delivery.gif
   sidebar-resize.gif
 plugins/
+  message-delivery/
+    package.json
+    tsconfig.json
+    tui.tsx
   sidebar-resize/
     package.json
     tsconfig.json
