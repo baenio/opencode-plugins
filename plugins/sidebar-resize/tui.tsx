@@ -49,7 +49,7 @@ export default Plugin.define({
           sidebar.width = value;
           const inner = sidebar.getChildren().find(child => child.width > 1);
           if (inner) inner.width = value;
-          setHandleLeft(Math.max(0, sidebar.x - 1));
+          setHandleLeft(Math.max(0, dimensions().width - value - 1));
         };
 
         const setClampedWidth = (value: number) => {
