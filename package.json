@@ -1,0 +1,10 @@
+{
+  "name": "opencode-plugins",
+  "private": true,
+  "workspaces": [
+    "plugins/*"
+  ],
+  "scripts": {
+    "typecheck": "bun run --filter '*' typecheck"
+  }
+}
